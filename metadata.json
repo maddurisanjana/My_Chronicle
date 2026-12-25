@@ -1,0 +1,6 @@
+{
+  "name": "Sanjana's Diary",
+  "description": "My Life. My Memories. My Plans. My World. A private personal sanctuary for daily schedule, time tracking, expenses, calendar reminders, diary, notes, favourites, photo gallery, quotes, and goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
